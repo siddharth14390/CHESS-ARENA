@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chess Arena — Think Sharper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo">♞ CHESS<span>ARENA</span></a>
+  <nav>
+    <a href="#arena">Play</a>
+    <a href="#profile">Profile</a>
+    <a href="#arena">Leaderboard</a>
+  </nav>
+  <div class="online"><i></i> Arena online</div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <div class="eyebrow">— THE NEXT MOVE IS YOURS</div>
+      <h1>Think<br>sharper.<br><span>Play<br>stronger.</span></h1>
+      <p>Enter the arena, challenge the computer and build your chess legacy — one move at a time.</p>
+      <a href="#arena" class="enter-btn">Enter the arena <span>↘</span></a>
+    </div>
+
+    <div class="hero-art">
+      <div class="orbit">
+        <div class="orbit-inner">♛</div>
+        <small>STRATEGY</small>
+        <label>PRECISION</label>
+      </div>
+      <div class="rating-card">
+        <span>♟</span>
+        <div>
+          <small>YOUR CURRENT RATING</small>
+          <h2>1000</h2>
+          <small class="purple">ARENA ELO</small>
+        </div>
+        <b>↗</b>
+      </div>
+    </div>
+  </section>
+
+  <section class="arena" id="arena">
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">01 / THE BATTLEFIELD</div>
+        <h2>Play a game</h2>
+      </div>
+      <div class="ready"><i></i> READY TO PLAY</div>
+    </div>
+
+    <div class="game-layout">
+      <div class="settings">
+        <div class="settings-title">♟ GAME SETTINGS</div>
+        <h3>Choose your challenge</h3>
+
+        <div class="setting-row">
+          <label for="difficulty">Computer strength</label>
+          <strong id="levelText">Beginner · Level 0</strong>
+        </div>
+        <input type="range" id="difficulty" min="0" max="20" value="0">
+
+        <div class="range-labels">
+          <span>Beginner</span><span>Expert</span>
+        </div>
+
+        <div class="setting-row">
+          <label>Play as</label>
+          <select id="colorChoice">
+            <option value="w">White</option>
+            <option value="b">Black</option>
+          </select>
+        </div>
+
+        <div class="setting-row">
+          <label>Opponent</label>
+          <strong>Stockfish Engine</strong>
+        </div>
+
+        <button class="new-game" id="newGame">Start New Game ↗</button>
+      </div>
+
+      <div class="board-area">
+        <div class="player-bar">
+          <div class="avatar">♟</div>
+          <div><strong>Stockfish</strong><small>Computer opponent</small></div>
+          <span class="elo" id="botElo">LEVEL 0</span>
+        </div>
+
+        <div id="board" class="board"></div>
+
+        <div class="player-bar bottom-player">
+          <div class="avatar human">♙</div>
+          <div><strong>You</strong><small>White player</small></div>
+          <span class="elo">1000 ELO</span>
+        </div>
+
+        <div class="game-status" id="gameStatus">Your turn. Make your move!</div>
+
+        <div class="game-controls">
+          <button id="undo">↶ Undo</button>
+          <button id="flip">⇅ Flip board</button>
+          <button id="restart">⟳ Restart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bottom-info" id="profile">
+    <div>
+      <span>YOUR JOURNEY</span>
+      <h2>Every move makes you stronger.</h2>
+    </div>
+    <div class="stat-card">
+      <small>GAMES PLAYED</small>
+      <h2 id="gamesPlayed">0</h2>
+    </div>
+    <div class="stat-card">
+      <small>YOUR RATING</small>
+      <h2>1000</h2>
+    </div>
+  </section>
+</main>
+
+<footer>CHESSARENA © 2026 · BUILT FOR STRATEGISTS</footer>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
